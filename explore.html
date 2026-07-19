@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanders-Explore Page</title>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<link rel="stylesheet" href="explore.css">
+</head>
+<body>
+ <nav class="navbar">
+
+<div class="logo">
+<i class="fa-solid fa-plane"></i>
+<h2>Wanderly</h2>
+</div>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+<li><a href="about.html">About</a></li>
+<li><a class="active" href="explore.html">Explore</a></li>
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<button id="login-btn">login</button>
+
+</nav>
+
+<section class="heading">
+
+<h1>Explore Destinations</h1>
+
+<i class="fa-solid fa-plane plane"></i>
+
+</section>
+<input type="text" id="searchInput" placeholder="Search destinations...">
+
+<div class="filters">
+<button class="filter-btn active-btn" data-filter="all">All</button>
+ <button class="filter-btn" data-filter="beaches">Beaches</button>
+    <button class="filter-btn" data-filter="mountain">Mountain</button>
+    <button class="filter-btn" data-filter="city">City</button>
+    <button class="filter-btn" data-filter="adventure">Adventure</button>
+</div>
+<section class="destinations">
+    <div class="destination beaches">
+    <img src="https://tse2.mm.bing.net/th/id/OIP.rWakubhzUJYgAQSlb0nSmgHaE8?rs=1&pid=ImgDetMain&o=7&rm=3">
+    <h3>Bali, Indonesia</h3>
+    <p>From $499</p>
+</div>
+
+<div class="destination beaches">
+    <img src="https://c8.alamy.com/comp/KERXXK/santorini-over-sunset-famous-blue-domes-and-caldera-view-greece-KERXXK.jpg">
+    <h3>Santorini, Greece</h3>
+    <p>From $699</p>
+</div>
+
+<div class="destination mountain">
+    <img src="https://tse4.mm.bing.net/th/id/OIP.INDTqsKThVIyA77IKLP95gHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+    <h3>Switzerland</h3>
+    <p>From $699</p>
+</div>
+
+<div class="destination city">
+    <img src="https://wallpapercat.com/w/full/d/2/8/31214-1920x1080-desktop-1080p-japan-background-image.jpg">
+    <h3>Tokyo, Japan</h3>
+    <p>From $799</p>
+</div>
+
+<div class="destination beaches">
+    <img src="https://th.bing.com/th/id/OIF.nDYBEUso9RYGJO1VsnuHXw?w=321&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+    <h3>Maldives</h3>
+    <p>From $599</p>
+</div>
+
+<div class="destination city">
+    <img src="https://www.bing.com/th/id/OIP.6Yrhn7ORfVo_4tS4VaSPxQHaEo?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2">
+    <h3>Paris, France</h3>
+    <p>From $649</p>
+</div>
+
+<div class="destination city">
+    <img src="https://cdn.usawanderers.com/wp-content/uploads/2022/01/Things-to-Know-Before-Visiting-New-York-City-featured.jpg">
+    <h3>New York, USA</h3>
+    <p>From $899</p>
+</div>
+
+<div class="destination adventure">
+    <img src="https://th.bing.com/th/id/OIP.XOuzPDJuVXC6g4mrHzwm9wHaE7?w=263&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3">
+    <h3>Dubai, UAE</h3>
+    <p>From $699</p>
+</div>
+
+</section>
+<footer>
+
+<div class="footer">
+
+<div>
+
+<h3>Wanderly</h3>
+
+<p>
+Let's make your next journey your best adventure yet.
+</p>
+
+<div class="social">
+
+<i class="fab fa-facebook-f"></i>
+<i class="fab fa-twitter"></i>
+<i class="fab fa-instagram"></i>
+<i class="fab fa-linkedin-in"></i>
+
+</div>
+
+</div>
+
+<div>
+
+<h4>Quick Links</h4>
+
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="explore.html">Explore</a>
+<a href="contact.html">Contact</a>
+
+</div>
+
+<div>
+
+<h4>Top Destinations</h4>
+
+<a href="#">Bali</a>
+<a href="#">Greece</a>
+<a href="#">Japan</a>
+<a href="#">Sydney</a>
+
+</div>
+
+<div>
+
+<h4>Support</h4>
+
+<a href="#">FAQ</a>
+<a href="#">Privacy Policy</a>
+<a href="#">Terms & Conditions</a>
+
+</div>
+
+<div>
+
+<h4>Newsletter</h4>
+
+<p>Subscribe to get the latest travel updates and offers.</p>
+
+<div class="newsletter">
+
+<input type="email" placeholder="Enter your email">
+
+<button id="subscribeBtn">
+<i class="fa-solid fa-paper-plane"></i>
+</button>
+
+</div>
+
+</div>
+
+</div>
+<hr>
+<p class="copy">
+© 2024 Wanderly. All Rights Reserved.
+</p>
+</footer> 
+<script src="explore.js"></script>  
+</body>
+</html>

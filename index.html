@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly</title>
+    <link rel="stylesheet" href="style.css"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    
+</head>
+<body>
+    <div class="navbar">
+      <div class="logo">
+    <i class="fa-solid fa-plane"></i>
+        <h2>wanderly</h2>
+        </div>
+        <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="explore.html">Explore</a>
+        <a href="contact.html">Contact</a>
+        <a href="login.html" class="btn">Login</a>
+        </div>
+        </div>
+        <section class="hero">
+        <h1>Explore The<br>Beauty Of The World</h1>
+        <p>Discover amazing places at exclusive deals<br>
+        and make your journey unforgetable.</p>
+        <div class="hero-buttons">
+        <button class="explore-btn">Explore Now</button>
+        <button class="learn">Learn More</button>
+        </div>
+        </section>
+        <div class="booking-box">
+
+    <form id="bookingForm">
+
+        <div class="booking-item">
+            <label>📍 Location
+                <br>
+                <input type="text" id="location" placeholder="Enter the Location">
+                Where are you going?
+            </label>
+        </div>
+
+        <div class="booking-item">
+            <label>📅 Check In
+                <br>
+                <input type="date" name="checkin">
+            </label>
+        </div>
+
+        <div class="booking-item">
+            <label>📅 Check Out
+                <br>
+                <input type="date" name="checkout">
+            </label>
+        </div>
+
+        <div class="booking-item">
+            <label>👤 Guests
+                <br>
+                <input type="number" name="guests" min="1" placeholder="Guests">
+            </label>
+        </div>
+
+        <button type="submit" class="search-btn" id="searchBtn">
+            Search
+        </button>
+
+        <button type="reset">
+            Reset
+        </button>
+
+    </form>
+
+</div>
+<section class="popular">
+    <div class="section-header">
+        <h2>Popular Destinations</h2>
+        <a href="#">View All</a>
+    </div>
+
+    <div class="destination-grid">
+
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.OINRF_r_JyOH80rC0WzxCAHaEK?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" alt="Bali">
+            <div class="card-content">
+                <h3>Bali, Indonesia</h3>
+                <p>From $499</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.CamCUcbsCGSHw1t3D3y6KgHaE7?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" alt="Santorini">
+            <div class="card-content">
+                <h3>Santorini, Greece</h3>
+                <p>From $699</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.mS6pi5OreJEXcCPXrxgn0QHaEK?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" alt="Switzerland">
+            <div class="card-content">
+                <h3>Switzerland</h3>
+                <p>From $899</p>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://www.bing.com/th/id/OIP.lilpuEVpKodYkCGyST9SGwHaE7?w=193&h=135&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" alt="Tokyo">
+            <div class="card-content">
+                <h3>Tokyo, Japan</h3>
+                <p>From $799</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+<script src="main.js"></script>
+</body>
+</html>
